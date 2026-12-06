@@ -63,6 +63,7 @@ jobs:
     env:
       CONFIG: ${{ inputs.configuration || 'Release' }}
       KEEP_TOPSHELF: ${{ inputs.include_top_shelf && '1' || '0' }}
+      ALLOW_MISSING_RUNTIME_CONFIG: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish && '1' || '0' }}
       PUBLISH: ${{ (github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/tvos-v'))) }}
       # Set for a stable release build (push of a tvos-v<version> tag).
       RELEASE_TAG: ${{ startsWith(github.ref, 'refs/tags/tvos-v') && github.ref_name || '' }}
@@ -82,7 +83,14 @@ jobs:
         run: |
           missing=0
           for k in SUPABASE_URL SUPABASE_ANON_KEY TRAKT_CLIENT_ID TRAKT_CLIENT_SECRET SIMKL_CLIENT_ID; do
-            if [ -z "${!k}" ]; then echo "::error::secret $k is not set"; missing=1; fi
+            if [ -z "${!k}" ]; then
+              if [ "$ALLOW_MISSING_RUNTIME_CONFIG" = "1" ]; then
+                echo "::warning::secret $k is not set; its integration will be unavailable in this non-release build"
+              else
+                echo "::error::secret $k is not set"
+                missing=1
+              fi
+            fi
           done
           exit $missing
 
