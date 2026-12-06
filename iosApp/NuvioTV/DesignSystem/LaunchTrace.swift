@@ -17,7 +17,7 @@ enum LaunchTrace {
     /// first, so all elapsed values read as "ms since app init".
     static let t0 = Date()
 
-    private static let logger = Logger(subsystem: "com.nuvio.media.NuvioTV", category: "LaunchTrace")
+    private static let logger = Logger(subsystem: "com.sonnybstmincloud.krewtv", category: "LaunchTrace")
     private static let lock = NSLock()
 
     // Artwork counters (guarded by `lock`; artwork completions land from multiple tasks).

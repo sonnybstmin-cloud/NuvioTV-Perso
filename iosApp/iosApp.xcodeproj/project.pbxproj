@@ -854,14 +854,14 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = NuvioTopShelf/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = NuvioTopShelf;
+				INFOPLIST_KEY_CFBundleDisplayName = KrewTVTopShelf;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.nuvio.media.NuvioTV.NuvioTopShelf;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonnybstmincloud.krewtv.NuvioTopShelf;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = appletvos;
@@ -885,14 +885,14 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = NuvioTopShelf/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = NuvioTopShelf;
+				INFOPLIST_KEY_CFBundleDisplayName = KrewTVTopShelf;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.nuvio.media.NuvioTV.NuvioTopShelf;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonnybstmincloud.krewtv.NuvioTopShelf;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = appletvos;
@@ -921,6 +921,7 @@
 				"FRAMEWORK_SEARCH_PATHS[sdk=appletvsimulator*]" = "$(SRCROOT)/../shared/build/bin/tvosSimulatorArm64/debugFramework";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = NuvioTV/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = KrewTV;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -932,7 +933,7 @@
 					"-framework",
 					SharedCore,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.nuvio.media.NuvioTV;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonnybstmincloud.krewtv;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = appletvos;
@@ -961,6 +962,7 @@
 				"FRAMEWORK_SEARCH_PATHS[sdk=appletvsimulator*]" = "$(SRCROOT)/../shared/build/bin/tvosSimulatorArm64/releaseFramework";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = NuvioTV/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = KrewTV;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -972,7 +974,7 @@
 					"-framework",
 					SharedCore,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.nuvio.media.NuvioTV;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonnybstmincloud.krewtv;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = appletvos;
@@ -995,7 +997,7 @@
 				DEVELOPMENT_TEAM = WNYA9B575G;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.nuvio.media.NuvioTVUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonnybstmincloud.krewtvUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = appletvos;
 				SWIFT_VERSION = 5.0;
@@ -1013,7 +1015,7 @@
 				DEVELOPMENT_TEAM = WNYA9B575G;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.nuvio.media.NuvioTVUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonnybstmincloud.krewtvUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = appletvos;
 				SWIFT_VERSION = 5.0;
@@ -1034,7 +1036,7 @@
 				"FRAMEWORK_SEARCH_PATHS[sdk=appletvsimulator*]" = "$(SRCROOT)/../shared/build/bin/tvosSimulatorArm64/debugFramework";
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.nuvio.media.NuvioTVTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonnybstmincloud.krewtvTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = appletvos;
 				SWIFT_VERSION = 5.0;
@@ -1056,7 +1058,7 @@
 				"FRAMEWORK_SEARCH_PATHS[sdk=appletvsimulator*]" = "$(SRCROOT)/../shared/build/bin/tvosSimulatorArm64/releaseFramework";
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.nuvio.media.NuvioTVTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonnybstmincloud.krewtvTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = appletvos;
 				SWIFT_VERSION = 5.0;
